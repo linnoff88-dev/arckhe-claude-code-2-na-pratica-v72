@@ -4,7 +4,7 @@
 
 As novidades do Claude Code para quem não programa, em sete aulas curtas, abertas e gratuitas. Cada novidade é testada num trabalho real (o curso de planilhas da Carla), com prompt pronto, prática com "pronto quando" e teste comentado. O curso diz o que é prévia, beta ou só nos EUA. "Claude Code 2.0" é o apelido das versões 2.1.x.
 
-**Guia de consulta das 13 novidades (com os prompts):** https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/claude-code-2/guia/
+**Guia de consulta das 13 novidades (com os prompts):** https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/guia/
 
 | # | Aula | Página |
 |---|---|---|
