@@ -1,4 +1,6 @@
-# Claude Code 2.0 na prática — curso ARCKHé AI v7.2
+[![arckhe-claude-code-2-na-pratica-v72 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/)
+
+# Claude Code 2.0 na prática — curso ARCKHÉ AI v7.2
 
 **🇧🇷 [Curso em português](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/) · 🇺🇸 [English](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/en/) · 🇪🇸 [Español](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/es/)**
 
@@ -28,11 +30,11 @@ Legenda: 🧠 sessão com o Nei · ⚙️ script/timer · 🤖 `claude -p` / sub
 6. 🤖 Revisor independente (agente novo, persona do público) → corrigir → revisar de novo; notas em `~/projetos/wifi/scripts/revisor-nota.py`.
 7. ⚙️ EN/ES: `python3 ~/.claude/skills/formato-curso-v72/scripts/traduzir.py . en es` (tradutor central) → `gerar.py --lang en|es` → `validar.py --lang en|es` → conferir rótulos dos conferidores.
 8. ⚙️ Publicar: commit (autor linnoff88-dev) + `gh repo create linnoff88-dev/claude-code-2-na-pratica-v72 --public --source . --push` + GitHub Pages da raiz.
-9. 🧠 Vídeos (explicavideo 16:9 + 9:16 e rtex 9:16) → lives4, ARCKHé AI.CCODE, metritds; portal linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72 (skill `atualiza-portal`).
+9. 🧠 Vídeos (explicavideo 16:9 + 9:16 e rtex 9:16) → lives4, ARCKHÉ AI.CCODE, metritds; portal https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72 (skill `atualiza-portal`).
 
-Conteúdo aberto e gratuito · [ARCKHé AI](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/)
+Conteúdo aberto e gratuito · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72)
 
-## Mais no ARCKHé AI
+## Mais no ARCKHÉ AI
 
 - [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/cursos/389-claude-code-2-0-na-pratica-as-novidades-do-claude-code-para-quem-nao-programa/)
 - [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/aprender-inteligencia-artificial/)
