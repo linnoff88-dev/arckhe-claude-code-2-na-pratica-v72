@@ -36,6 +36,6 @@ Conteúdo aberto e gratuito · [ARCKHÉ AI](https://linnoff88-dev.github.io/arck
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/cursos/389-claude-code-2-0-na-pratica-as-novidades-do-claude-code-para-quem-nao-programa/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/)
