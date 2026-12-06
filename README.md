@@ -1,8 +1,8 @@
-[![arckhe-claude-code-2-na-pratica-v72 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/)
+[![arckhe-claude-code-2-na-pratica-v72 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/guia/)
 
 # Claude Code 2.0 na prática — curso ARCKHÉ AI v7.2
 
-**🇧🇷 [Curso em português](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/) · 🇺🇸 [English](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/en/) · 🇪🇸 [Español](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/es/)**
+**🇧🇷 [Curso em português](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/guia/) · 🇺🇸 [English](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/en/) · 🇪🇸 [Español](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/es/)**
 
 As novidades do Claude Code para quem não programa, em sete aulas curtas, abertas e gratuitas. Cada novidade é testada num trabalho real (o curso de planilhas da Carla), com prompt pronto, prática com "pronto quando" e teste comentado. O curso diz o que é prévia, beta ou só nos EUA. "Claude Code 2.0" é o apelido das versões 2.1.x.
 
@@ -30,12 +30,12 @@ Legenda: 🧠 sessão com o Nei · ⚙️ script/timer · 🤖 `claude -p` / sub
 6. 🤖 Revisor independente (agente novo, persona do público) → corrigir → revisar de novo; notas em `~/projetos/wifi/scripts/revisor-nota.py`.
 7. ⚙️ EN/ES: `python3 ~/.claude/skills/formato-curso-v72/scripts/traduzir.py . en es` (tradutor central) → `gerar.py --lang en|es` → `validar.py --lang en|es` → conferir rótulos dos conferidores.
 8. ⚙️ Publicar: commit (autor linnoff88-dev) + `gh repo create linnoff88-dev/claude-code-2-na-pratica-v72 --public --source . --push` + GitHub Pages da raiz.
-9. 🧠 Vídeos (explicavideo 16:9 + 9:16 e rtex 9:16) → lives4, ARCKHÉ AI.CCODE, metritds; portal https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72 (skill `atualiza-portal`).
+9. 🧠 Vídeos (explicavideo 16:9 + 9:16 e rtex 9:16) → lives4, ARCKHÉ AI.CCODE, metritds; portal https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/guia/ (skill `atualiza-portal`).
 
-Conteúdo aberto e gratuito · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72)
+Conteúdo aberto e gratuito · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/guia/)
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/guia/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/guia/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/guia/)
